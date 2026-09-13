@@ -1,4 +1,4 @@
-#  Hi, I'm Debajyoti Karmakar
+#  Hi, I'm Deb
 
 
 <div align="center">
